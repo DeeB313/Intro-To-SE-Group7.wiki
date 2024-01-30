@@ -1,3 +1,1 @@
-1/26/2023
-1:30PM-2:30PM
-
+List of Meetings held for Sprint 1
