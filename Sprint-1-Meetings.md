@@ -1,1 +1,0 @@
-List of meetings held during Sprint 1
