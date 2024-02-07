@@ -1,1 +1,1 @@
-Description:
+Upon logging into the website, the seller will be greeted with a different home page. At the top of the page it will feature all of the currently listed items from that specific seller as well as all the listed items from every sellers under it. The seller will have another button not available to the buyer. Pressing the button will let the buyer submit a form to list an item they want to sell. Upon successful submission, the request to list an item will be sent to the admin.
