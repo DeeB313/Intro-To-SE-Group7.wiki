@@ -1,1 +1,1 @@
-Description:
+Admin will have a similar home page to the buyer as well as 2 different tab for pending request to list items, as well as all user information (sellers, buyers, admins). The admin can go through pending request tab to either approve or disapprove requests from the sellers to list an item. The admin can look through all of the users information, change the information, and delete user as well. The admin user will basically have the highest privilege.
