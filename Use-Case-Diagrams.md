@@ -1,6 +1,6 @@
-1.
-![](https://drive.google.com/file/d/1Jc8llCdp5lXUvTU9CGf7kfELVeAQfBH-/view?usp=drive_link)
-2.
-![](https://drive.google.com/file/d/1SRm-Eyd2_8FZ3A93SPngQ43evfPEtL7k/view?usp=drive_link)
-3.
-![](https://drive.google.com/file/d/1DQE2fQ8VkuoC5EqNifKlIZlPXDEfkJ2w/view?usp=drive_link)
+1. User:<br>
+![UserUseCaseDiagram](https://github.com/DeeB313/Intro-To-SE-Group7/assets/156825806/b7e59c40-54b3-477b-8d80-41a91ca349ba)
+2. Seller:<br>
+![SellerUseDiagram](https://github.com/DeeB313/Intro-To-SE-Group7/assets/156825806/db68469e-9310-4b47-bfcb-191f2288154c)
+3. Admin:<br>
+![AdminUseDiagrams](https://github.com/DeeB313/Intro-To-SE-Group7/assets/156825806/3fe78463-7256-4056-813a-f203700d6d03)
