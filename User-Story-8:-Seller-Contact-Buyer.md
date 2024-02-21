@@ -1,1 +1,1 @@
-Seller
+Seller will have already logged in and can access their sold items. Connected to each item will be the associated buyer and their email address for contact. 
