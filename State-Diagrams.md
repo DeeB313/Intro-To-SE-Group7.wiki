@@ -25,3 +25,5 @@ User Story #12 [User View Account Information]:<br>
 User Story #13 [Buyer Buy Cart]:<br>
 
 User Story #14 [Buyer Compare Item]:<br>
+
+User Story #15 []:<br>
