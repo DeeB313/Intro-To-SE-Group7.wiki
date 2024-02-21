@@ -1,1 +1,1 @@
-Admin
+Admin will have logged in, exited their main menu ad be under "Active User Accounts," where they can click on a specific user. Under the selected user, admin can monitor all account activity, such as log in and log out activity and purchases, and will be able to choose further actions of blocking or contacting.
