@@ -1,1 +1,1 @@
-User
+User, be it admin, buyer, or seller, will already have signed in to be able to see the homepage. From the homepage's main menu, the user will be able to access their account information. By choosing to view account information, the user specific information will be pulled from the database to be displayed. For their account information, the user will be able to request to change their information which will be processed and updated in the database. 
