@@ -1,1 +1,1 @@
-User
+Regardless of the user, a user will have to be logged in to log out. No matter what page of the website the user is on they have the option to see the log out icon at the top of the page and be redirected to the website launch page where they choose to sign in/ register. If the user closes the website without properly logging out, they will automatically be logged out in a force quit.
