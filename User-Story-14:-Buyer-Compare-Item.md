@@ -1,1 +1,0 @@
-Buyer would have already logged in, searched, and loaded the book selection page. On this page buyers will be able to compare prices from different sellers and book quality (new, used, or worn/old) for the same book. They will be granted a preview of prices and quality under each book before making a direct selection.
