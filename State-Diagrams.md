@@ -23,7 +23,8 @@ User Story #11 [User Log Out]:<br>
 User Story #12 [User View Account Information]:<br>
 ![UserViewAccountInfo](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/7993edca-b0eb-45e5-97a9-4c9aa6dd4918)<br><br><br>
 User Story #13 [Buyer Buy Cart]:<br>
-
+![BuyerBuyCart](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/031ea6c2-96d1-4a78-af46-fca6b22e83ff)<br><br><br>
 User Story #14 [Buyer Compare Item]:<br>
-
+![BuyerCompareItem](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/ef0a40ae-73e5-45a5-934c-c64e51367b7c)<br><br><br>
 User Story #15 [Admin Monitor User]:<br>
+![AdminMonitorUser](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/6a713c2b-5a8b-4a53-a6b4-08c7687c88af)<br><br><br>
