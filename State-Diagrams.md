@@ -1,3 +1,5 @@
+* If any images seem blurry, opening in new tab displays them correctly.
+
 User Story  #1 [User Registration]:<br>
 ![UserRegistrationState](https://github.com/DeeB313/Intro-To-SE-Group7/assets/156825806/fe2d902c-b903-44cb-85b7-73ff9754bc5f)<br><br><br>
 User Story  #2 [Buyer Add to Cart]:<br>
