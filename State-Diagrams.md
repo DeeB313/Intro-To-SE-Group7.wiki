@@ -13,15 +13,15 @@ User Story  #6 [Buyer Search Items]:<br>
 User Story  #7 [Seller Sell Item]:<br>
 ![SellerSell_ItemState](https://github.com/DeeB313/Intro-To-SE-Group7/assets/156825806/27c0a287-3417-433b-ad19-d18aa1e95823)<br><br><br>
 User Story  #8 [Seller Contact Buyer]:<br>
-![SellerContactBuyer](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/1a52e50d-2cf3-4002-9607-228a3bb840dc)<br><br><br>
+![SellerContactBuyer](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/bdd2098a-0512-439e-acc0-3d0aff84d878)<br><br><br>
 User Story  #9 [Admin Block User]:<br>
-![AdminBlockUser](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/959184e9-22d0-47f4-bf59-34919b4daf83)<br><br><br>
+![AdminBlockUser](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/bb4e9127-12fe-4e3e-b66f-d60624718664)<br><br><br>
 User Story #10 [Buyer View Cart]:<br>
-![BuyerViewCart](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/5b86b613-8d6d-47a5-83e7-344280583349)<br><br><br>
+![BuyerViewCart](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/86c654f3-b8e4-475e-ae18-1c7e158044ed)<br><br><br>
 User Story #11 [User Log Out]:<br>
-![UserLogOut](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/ad25e063-3601-4084-94ac-911b96c7a760)<br><br><br>
+![UserLogOut](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/835fa25c-4b13-433b-9d7c-378354514199)<br><br><br>
 User Story #12 [User View Account Information]:<br>
-![UserViewAccountInfo](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/7993edca-b0eb-45e5-97a9-4c9aa6dd4918)<br><br><br>
+![UserViewAccountInfo](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/1b9f7f4a-761d-4de3-a583-5385a5ea1eeb)<br><br><br>
 User Story #13 [Buyer Buy Cart]:<br>
 ![BuyerBuyCart](https://github.com/DeeB313/Intro-To-SE-Group7/assets/116905211/d0a01386-51b6-4be8-a728-ba6b510e958b)<br><br><br>
 User Story #14 [Buyer Compare Item]:<br>
