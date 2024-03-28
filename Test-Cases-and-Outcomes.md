@@ -1,5 +1,10 @@
 Login Test Cases:   
 ```    
+from django.test import TestCase
+from django.contrib.auth.models import User
+from django.urls import reverse
+
+# Create your tests here.
 class LoginTestCase(TestCase):
     username = "loginTest"
     password = "testingLogin"
@@ -44,7 +49,13 @@ class LoginTestCase(TestCase):
 ```
 Outcome:
 ```
-Ran 3 tests in 1.562s
+Found 3 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+...
+----------------------------------------------------------------------
+Ran 3 tests in 1.749s
 
 OK
+Destroying test database for alias 'default'...
 ```
