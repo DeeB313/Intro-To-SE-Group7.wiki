@@ -1,5 +1,4 @@
 [Acceptance Tests](file:///C:/Users/jeffe/OneDrive/Documents/Intro%20to%20SE%202024/Sprint%203/Acceptance%20Tests.pdf)
-
 **User Story 1:** 
 
 User Registration:
