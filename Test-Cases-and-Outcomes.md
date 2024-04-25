@@ -207,7 +207,7 @@ class OrderTestCase(TestCase):
         self.assertIsNotNone(order.id)
 ```
 
-Outcome:
+Outcome: (Generate using Django and Pytest)
 ```
 Found 14 test(s).
 Creating test database for alias 'default'...
