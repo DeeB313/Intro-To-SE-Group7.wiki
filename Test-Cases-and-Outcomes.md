@@ -298,13 +298,12 @@ class EditItemsTestCase(TestCase):
         edited_product = Product.objects.get(pk=self.product.pk)
 
         self.assertEqual(edited_product.price, 100)
-
-Outcome: (Generate using Django and Pytest)
 ```
+Outcome: (Generate using Django and Pytest)
+
 Found 21 test(s).
 Creating test database for alias 'default'...
 System check identified no issues (0 silenced).
-.....................
 ----------------------------------------------------------------------
 Ran 21 tests in 18.260s
 
