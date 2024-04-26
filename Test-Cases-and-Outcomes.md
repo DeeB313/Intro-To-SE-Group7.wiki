@@ -301,11 +301,11 @@ class EditItemsTestCase(TestCase):
 ```
 Outcome: (Generate using Django and Pytest)
 ```
-Found 21 test(s).
+**Found 21 test(s).**
 Creating test database for alias 'default'...
 System check identified no issues (0 silenced).
 ----------------------------------------------------------------------
-Ran 21 tests in 18.260s
+**Ran 21 tests in 18.260s**
 
 OK
 Destroying test database for alias 'default'...
