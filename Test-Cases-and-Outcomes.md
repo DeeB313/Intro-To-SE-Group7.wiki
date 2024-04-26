@@ -206,15 +206,107 @@ class OrderTestCase(TestCase):
         order.save()
         self.assertIsNotNone(order.id)
 ```
+Category and Compare Test Cases
+```
+class CategoryTestCase(TestCase):
+    
+    #Testing Model for Category-- ensure instance of object with values is made
+    # and insure instance of class is being made
+    def test_model_Catgeory(self):
+        # Create a category
+        self.category = Category.objects.create(title='Test Category', slug='test-category')
+        
+        genre1= self.category        
+
+        self.assertEquals(str(genre1), 'Test Category')
+        self.assertTrue(isinstance(genre1, Category))
+
+class CompareTestCase(TestCase):
+    def setUp(self):
+        self.user = User.objects.create_user(username='testuser', password='testpassword!', is_staff=True)
+        self.newuser = User.objects.create_user(username='seconduser', password='test1password!', is_staff=False)
+        self.category = Category.objects.create(title='Test Category', slug='test-category')
+        self.newcategory = Category.objects.create(title='Test Category', slug='test-category')
+        self.product=Product.objects.create(user=self.user, category=self.category, title='Edited Product title', slug='test-product', description='Edited Product Description', price=100)
+        self.other=Product.objects.create(user=self.newuser, category=self.category, title='Edited Product title', slug='test-product2', description='Edited Product Description', price=120)
+
+
+    def test_compare(self):
+        #make first object
+        original_product= self.product
+        category= str(original_product.category)
+        self.assertEquals(category,'Test Category')
+        #second
+        similar_product= self.other
+        newCategory= str(similar_product.category)
+        
+        self.assertEquals(newCategory,'Test Category')
+        #compare both
+        self.assertEqual(category, newCategory)
+```
+Edit Items Test Case
+```
+class EditItemsTestCase(TestCase):
+    def setUp(self):
+        self.user = User.objects.create_user(username='testuser', password='testpassword!', is_staff=True)
+        self.category = Category.objects.create(title='Test Category', slug='test-category')
+        self.product = Product.objects.create(user=self.user, category=self.category, title='Edited Product title', slug='test-product', description='Edited Product Description', price=100)
+
+    def test_click_username_seller_detail_page_access(self):
+        seller_detail_url = reverse('seller_detail', kwargs={'pk': self.user.pk})
+        response = self.client.get(seller_detail_url)
+        self.assertEqual(response.status_code, 200)  #200 indicates successful access
+
+    def test_order_detail_page_access(self):
+        order = Order.objects.create(first_name=self.user, last_name=self.user)
+        order_detail_url = reverse('my_items_order_detail', kwargs={'pk': order.pk})
+        response = self.client.get(order_detail_url)
+        self.assertEqual(response.status_code, 302)  #302 indicates successful access
+
+    def test_edit_item_title(self):
+        edit_item_url = reverse('edit_items', kwargs={'pk': self.product.pk})
+        edited_data = {
+            'title': 'Edited Product title',
+            'price': 1500,
+        }
+        response = self.client.post(edit_item_url, edited_data)
+        self.assertEqual(response.status_code, 302)  # 302 indicates successful redirect
+        edited_product = Product.objects.get(pk=self.product.pk)
+
+        self.assertEqual(edited_product.title, 'Edited Product title')
+
+    def test_edit_item_description(self):
+        edit_item_url = reverse('edit_items', kwargs={'pk': self.product.pk})
+        edited_data = {
+            'description': 'Edited Product Description',
+        }
+        response = self.client.post(edit_item_url, edited_data)
+
+        self.assertEqual(response.status_code, 302)  # 302 indicates successful redirect
+        edited_product = Product.objects.get(pk=self.product.pk)
+
+        self.assertEqual(edited_product.description, 'Edited Product Description')
+
+    def test_edit_item_price(self):
+        edit_item_url = reverse('edit_items', kwargs={'pk': self.product.pk})
+        edited_data = {
+            'price': 100,
+        }
+        response = self.client.post(edit_item_url, edited_data)
+
+        self.assertEqual(response.status_code, 302)  # 302 indicates successful redirect
+        edited_product = Product.objects.get(pk=self.product.pk)
+
+        self.assertEqual(edited_product.price, 100)
 
 Outcome: (Generate using Django and Pytest)
 ```
-Found 14 test(s).
+**Found 21 test(s).**
 Creating test database for alias 'default'...
 System check identified no issues (0 silenced).
-..............
+.....................
 ----------------------------------------------------------------------
-Ran 14 tests in 24.929s
+**Ran 21 tests in 18.260s**
 
 OK
 Destroying test database for alias 'default'...
